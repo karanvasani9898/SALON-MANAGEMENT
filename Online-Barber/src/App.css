@@ -1,0 +1,25 @@
+/* =========================================
+   App.css — Online Barber Global Styles
+   ========================================= */
+
+/* -----------------------------------------
+   1. Reset & Base
+   ----------------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff;
+}
+
+/* -----------------------------------------
+   2. Page Layout (for non-Home pages)
+   ----------------------------------------- */
+.page {
+    text-align: center;
+    padding: 100px;
+    font-family: 'Inter', sans-serif;
+}
